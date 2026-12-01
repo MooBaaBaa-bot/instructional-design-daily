@@ -19,5 +19,50 @@
     "status": "待逐条全文核验",
     "note": "历史参考文献中的书目信息核对，不等于研究结论或 AI 外推已经核验。"
   },
-  "corrections": []
+  "corrections": [
+    {
+      "date": "2026-12-01",
+      "kind": "review-application",
+      "text": "2026-12-01 · 机制与核验：学习复习：练习中的可见表现与较持久的保持、迁移应分别判断。Soderstrom 与 Bjork 的综述说明两者可能分离；这不是“表现好就没有学习”，也不意味着刻意制造困难必然有效。核验范围：刊物第176–177页引言及摘要，运动与言语学习研究综述；未验证生成式 AI 产品。",
+      "source": "Soderstrom & Bjork (2015), Learning Versus Performance: An Integrative Review, 10(2), 176–199；应用部分为设计假设。",
+      "url": "https://bjorklab.psych.ucla.edu/wp-content/uploads/sites/13/2016/11/soderstorm_ra_learningvsperformance.pdf"
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "review-application",
+      "text": "2026-12-01 · 场景与功能决策：设计假设：高校统计教师发现 AI 答疑提高了当堂作业正确率，却不知道学生能否独立解释抽样偏差。产品分别保存首次回答、提示后修订与一周后独立变式题，教师据解释中的错误选择补教内容；不要把三种表现合并成一个掌握分。",
+      "source": "Soderstrom & Bjork (2015), Learning Versus Performance: An Integrative Review, 10(2), 176–199；应用部分为设计假设。",
+      "url": "https://bjorklab.psych.ucla.edu/wp-content/uploads/sites/13/2016/11/soderstorm_ra_learningvsperformance.pdf"
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "review-application",
+      "text": "2026-12-01 · 反例与边界：失败反例：助手先给完整推理，再用学生复制后的正确率证明学会。边界：延迟测验仍是特定条件下的表现证据；需控制材料难度、先验知识和工具可用性，多次测量比一次定论稳妥。若目标是人机协作能力，应另测允许工具的任务，不混同独立掌握。",
+      "source": "Soderstrom & Bjork (2015), Learning Versus Performance: An Integrative Review, 10(2), 176–199；应用部分为设计假设。",
+      "url": "https://bjorklab.psych.ucla.edu/wp-content/uploads/sites/13/2016/11/soderstorm_ra_learningvsperformance.pdf"
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "review-application",
+      "text": "2026-12-01 · 验证与学习指标：设计假设：同课学生随机使用现有答疑版或先作答再分级提示版，控制材料与学习时间。一周后无助手解释陌生调查的样本、总体与推论边界，由不知分组的教师盲评；报告缺测率、基础差异和提示依赖。当堂正确率与满意度只作过程信息，未观察到延迟差异时不宣称学习收益。",
+      "source": "Soderstrom & Bjork (2015), Learning Versus Performance: An Integrative Review, 10(2), 176–199；应用部分为设计假设。",
+      "url": "https://bjorklab.psych.ucla.edu/wp-content/uploads/sites/13/2016/11/soderstorm_ra_learningvsperformance.pdf"
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "review-application",
+      "text": "2026-12-01 · 复习题与参考分析：反思：作业正确率从七成升至九成，但延迟独立任务无差异，是否扩大上线？参考分析：目前只能支持即时表现改善，尚不能支持持久学习改善；先检查测验难度、缺测与样本不确定性，再核查是否过早给出答案，做限定范围试点。上述数字是假设情境，非用户数据或研究结果。",
+      "source": "Soderstrom & Bjork (2015), Learning Versus Performance: An Integrative Review, 10(2), 176–199；应用部分为设计假设。",
+      "url": "https://bjorklab.psych.ucla.edu/wp-content/uploads/sites/13/2016/11/soderstorm_ra_learningvsperformance.pdf"
+    }
+  ],
+  "claims": [
+    {
+      "claim": "习得期间表现与较持久的保持、迁移可能分离，不能只凭即时表现推断学习。",
+      "source": "https://bjorklab.psych.ucla.edu/wp-content/uploads/sites/13/2016/11/soderstorm_ra_learningvsperformance.pdf",
+      "locator": "刊物第176–177页，摘要与引言；PDF第1–2页。",
+      "scope": "运动和言语学习领域的综合综述；不直接验证高校生成式AI功能。",
+      "checkedAt": "2026-12-01"
+    }
+  ]
 }
