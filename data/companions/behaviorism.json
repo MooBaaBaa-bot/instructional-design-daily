@@ -19,5 +19,50 @@
     "status": "待逐条全文核验",
     "note": "历史参考文献中的书目信息核对，不等于研究结论或 AI 外推已经核验。"
   },
-  "corrections": []
+  "corrections": [
+    {
+      "date": "2026-12-02",
+      "kind": "review-application",
+      "text": "2026-12-02 · 机制与核验：本次聚焦行为主义中的操作性条件作用：观察特定行为及其后果，依据后续行为变化判断强化或惩罚。OpenStax《Psychology 2e》第6.3节区分：正、负表示增加或移除刺激，强化、惩罚分别指行为增加或减少。因此，扣分不应仅因令人不快就称为“负强化”；积分也不能只凭设计者意图认定为有效强化。该教材是概念依据，未核验具体高校 AI 效果。",
+      "source": "OpenStax, Psychology 2e, §6.3 Operant Conditioning；高校AI方案为设计假设。",
+      "url": "https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "review-application",
+      "text": "2026-12-02 · 场景与决策：设计假设：大学英语教师希望学生订正论证段落，平台却只奖励提交次数。将目标行为改为“指出原句问题、提交修改并解释依据”；AI 按教师样例给出针对性反馈，教师抽查误判，进度认可与已核查的订正行为相联系。分别记录首次解释、提示后修改和后续独立解释，避免把复制标准答案算作目标行为。",
+      "source": "OpenStax, Psychology 2e, §6.3 Operant Conditioning；高校AI方案为设计假设。",
+      "url": "https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "review-application",
+      "text": "2026-12-02 · 反例与边界：反例：每次点击重交都加分，学生切分一次修改反复提交；增加的是重交次数，未必是订正质量。边界：本文只讨论可观察行为的后果，不能据此推断内在动机、理解或长期迁移。语言表达困难者可口头说明；先提供必要示范，不以公开排名或取消帮助逼迫参与，识别错误时允许申诉。",
+      "source": "OpenStax, Psychology 2e, §6.3 Operant Conditioning；高校AI方案为设计假设。",
+      "url": "https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "review-application",
+      "text": "2026-12-02 · 验证与学习指标：设计假设：同课程随机比较现有提交奖励版与按订正质量反馈版，保持练习材料、时长和可用帮助一致。教师盲评问题定位、修改理由与论证质量；一周后用新段落无助手任务检验独立订正。另设事先告知的无积分观察期，记录订正是否持续、缺测和误判。该比较检验整套方案，不能将收益单独归因于积分；点击量、满意度只是过程指标。",
+      "source": "OpenStax, Psychology 2e, §6.3 Operant Conditioning；高校AI方案为设计假设。",
+      "url": "https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "review-application",
+      "text": "2026-12-02 · 复习题与参考分析：反思：积分让重交次数翻倍，但独立新段落订正无改善，下一步应增加奖励还是调整行为定义？参考分析：先抽样核对重交是否包含有效修改及解释，再排查 AI 是否直接给答案。把反馈绑定到可核查的目标行为，保留独立迁移测验。次数翻倍是假设情境；现有证据只支持活动量改变，不能证明理解提升。",
+      "source": "OpenStax, Psychology 2e, §6.3 Operant Conditioning；高校AI方案为设计假设。",
+      "url": "https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning"
+    }
+  ],
+  "claims": [
+    {
+      "claim": "操作性条件作用联系行为与后果；正负指增加或移除刺激，强化与惩罚按行为增加或减少区分。",
+      "source": "https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning",
+      "locator": "§6.3 开头定义；Table 6.2 及其前两段；Punishment 小节首段。",
+      "scope": "心理学教材中的概念界定，限于本次操作性条件作用复习，不证明积分或AI反馈能改善高校学习。",
+      "checkedAt": "2026-12-02"
+    }
+  ]
 }
