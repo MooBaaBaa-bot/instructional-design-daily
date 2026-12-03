@@ -19,5 +19,50 @@
     "status": "待逐条全文核验",
     "note": "历史参考文献中的书目信息核对，不等于研究结论或 AI 外推已经核验。"
   },
-  "corrections": []
+  "corrections": [
+    {
+      "date": "2026-12-03",
+      "kind": "review-application",
+      "text": "2026-12-03 · 机制与核验：强化复习：先定义可观察的目标行为，再判断其后果是否增加了该行为。OpenStax 第6.3节将每次目标行为后都给予强化称为连续强化，非每次给予称为部分或间歇强化；比率安排按反应次数，时距安排按时间区分。这里核验的是术语，不据此推荐随机奖励，更不将反应持续直接解释为理解或迁移。",
+      "source": "OpenStax, Psychology 2e, §6.3 Reinforcement Schedules；高校AI方案为设计假设。",
+      "url": "https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning"
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "review-application",
+      "text": "2026-12-03 · 场景与功能决策：设计假设：高校编程教师希望学生形成“预测错误原因—运行小测试—解释结果”的调试习惯。AI 平台先收取个人预测，测试后提供针对性信息；额外积分只关联经核查的有效调试解释。若试点要减少积分，应预先说明规则，保留测试结果、必要提示和求助入口，分开观察奖励减少与教学帮助减少的影响。",
+      "source": "OpenStax, Psychology 2e, §6.3 Reinforcement Schedules；高校AI方案为设计假设。",
+      "url": "https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning"
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "review-application",
+      "text": "2026-12-03 · 反例与边界：反例：产品把积分、错误定位与教师求助一起撤掉，之后学生停止调试，却把结果解释成“没有奖励就不学”。多项支持同时改变，无法定位原因。边界：积分是否有强化作用需看行为变化；学生基础、任务难度与奖励价值可能不同，不能预设固定撤除节奏适合所有人，也不能用不可预测奖励追求停留时长。",
+      "source": "OpenStax, Psychology 2e, §6.3 Reinforcement Schedules；高校AI方案为设计假设。",
+      "url": "https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning"
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "review-application",
+      "text": "2026-12-03 · 验证与学习指标：设计假设：先提供相同训练，再将学生随机分到保留积分或按明确规则减少积分两组，保持教学反馈、材料难度和时长一致。观察有效调试解释比例、无效反复提交和求助情况；一周后用新代码无助手测试定位、验证与解释能力，教师盲评并报告缺测及基础差异。行为保持与学习迁移分别报告，不把活跃、积分或满意度当作理解证据。",
+      "source": "OpenStax, Psychology 2e, §6.3 Reinforcement Schedules；高校AI方案为设计假设。",
+      "url": "https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning"
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "review-application",
+      "text": "2026-12-03 · 复习题与参考分析：反思：撤掉积分后调试次数下降，但独立新题成绩未变，是否说明学习倒退？参考分析：目前只见行为频率变化，不能据此断言能力下降。检查练习机会与任务难度是否相同，区分有效解释和重复操作，再观察延迟保持及不确定性。必要时恢复教学支持或调整奖励安排，不直接用更强奖励追求次数。",
+      "source": "OpenStax, Psychology 2e, §6.3 Reinforcement Schedules；高校AI方案为设计假设。",
+      "url": "https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning"
+    }
+  ],
+  "claims": [
+    {
+      "claim": "连续强化在每次目标行为后给予强化，部分强化并非每次给予；比率与时距安排分别依据反应次数与时间。",
+      "source": "https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning",
+      "locator": "§6.3 Reinforcement Schedules，连续与部分强化定义段及 Table 6.3 前的术语说明。",
+      "scope": "教材术语分类，不直接证明任何高校AI积分策略、撤除节奏或学习效果。",
+      "checkedAt": "2026-12-03"
+    }
+  ]
 }
