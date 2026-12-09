@@ -5,5 +5,6 @@
   "sociocultural-theory": "data/companions/sociocultural-theory.json",
   "constructivism": "data/companions/constructivism.json",
   "learning": "data/companions/learning.json",
-  "reinforcement": "data/companions/reinforcement.json"
+  "reinforcement": "data/companions/reinforcement.json",
+  "prior-knowledge": "data/companions/prior-knowledge.json"
 }
