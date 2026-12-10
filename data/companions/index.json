@@ -6,5 +6,6 @@
   "constructivism": "data/companions/constructivism.json",
   "learning": "data/companions/learning.json",
   "reinforcement": "data/companions/reinforcement.json",
-  "prior-knowledge": "data/companions/prior-knowledge.json"
+  "prior-knowledge": "data/companions/prior-knowledge.json",
+  "cognitive-load": "data/companions/cognitive-load.json"
 }

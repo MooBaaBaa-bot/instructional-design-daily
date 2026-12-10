@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "articleId": "cognitive-load",
+  "takeaway": "不要以更轻松或更短作为学得更好的替代指标。",
+  "scenario": "高校统计课程的 AI 辅导助手：新手同时查看公式、变量解释与聊天建议，难以跟住推导。",
+  "decision": "按教师确认的推理顺序提供提示，当前公式与解释相邻，可选扩展折叠；保留独立解释和新题练习。",
+  "counterexample": "一键生成完整推导后任务完成率上升，但无提示新题失败；删去必要条件也可能增加学习困难。",
+  "evaluation": "待验证实验：按前测基础分层随机比较现版与步骤提示版，教师、内容和学习时长尽量一致。主指标为无提示新题正确率、理由评分及一周后保持；辅指标为主观努力、提示依赖与查找错误。评分者尽量不知道版本；分别报告不同基础学生结果。",
+  "evidenceStatus": "作者综述支持理论区分；本文统计课场景和 AI 提示方案属于设计假设，尚无直接效果证据。",
+  "reflection": {
+    "question": "哪项提示增加查找却没有帮助理解？你将用什么结果决定保留它？",
+    "answer": "保存具体提示、对应学习目标与删改理由；比较无提示迁移和延迟解释表现。必要推理不能仅因使用少就删去。"
+  },
+  "related": [
+    "information-processing",
+    "prior-knowledge"
+  ],
+  "audit": {
+    "status": "出版社正文已核对；AI 方案待检验",
+    "note": "核对作者、年份、题名、卷页及指定正文段落。区分书目核对与理论主张核对；相关负荷不是稳定的独立第三类定论。"
+  },
+  "claims": [
+    {
+      "claim": "陌生信息加工受工作记忆限制，已有知识影响任务复杂性。",
+      "source": "https://link.springer.com/article/10.1007/s10648-019-09465-5",
+      "locator": "Human Cognitive Architecture Used in 1998；Categories of Cognitive Load 前五段",
+      "scope": "认知负荷理论的解释框架；不提供个体固定容量诊断，也不证明特定 AI 产品有效。",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "claim": "作者将相关负荷重新解释为处理内在负荷的资源分配，而非额外相加的独立负荷。",
+      "source": "https://link.springer.com/article/10.1007/s10648-019-09465-5",
+      "locator": "Categories of Cognitive Load，Germane cognitive load was defined 起的最后四段",
+      "scope": "该作者团队在2019综述中的修订表述，不代表所有研究均使用同一分类。",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "claim": "面向新手的教学指导随专长增长可能变得冗余，其优势可能减弱、消失或反转。",
+      "source": "https://link.springer.com/article/10.1007/s10648-019-09465-5",
+      "locator": "Expertise Reversal Effect全节；Guidance-Fading Effect前两段",
+      "scope": "已阅读作者2019综述对应正文，未逐篇核验引用实验；不保证所有任务均反转，不直接证明AI分层提示有效。",
+      "checkedAt": "2026-12-10"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-10",
+      "kind": "review-application",
+      "text": "2026-12-10 · 机制与核验：支持的价值取决于学习者已有知识。Sweller、van Merriënboer与Paas（2019）在Expertise Reversal Effect与Guidance-Fading Effect两节指出，面向新手的指导随专长增长可能变得冗余，优势可减弱乃至反转。此处核验作者综述正文，不代表逐篇重审原始实验；不能据此断言所有高年级学生都应少获得帮助，更不能证明特定AI适配策略有效。",
+      "source": "Sweller, van Merriënboer & Paas (2019), Cognitive Architecture and Instructional Design: 20 Years Later；Expertise Reversal Effect / Guidance-Fading Effect；2026-12-10核验。",
+      "url": "https://link.springer.com/article/10.1007/s10648-019-09465-5"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "review-application",
+      "text": "2026-12-10 · 产品场景与决策（设计假设）：大学电路分析课的AI助手对所有学生逐步解释节点电压法。新手需要明确节点、参考方向和方程关系，有基础者却被强制停顿打断。先用短任务检查相关先备知识；对新手展示教师审核的完整例题，再让其补全关键步骤；已能独立解释者直接做新题，同时保留按需查看示例入口。路径依据具体任务证据调整，学生可主动请求更多支持。",
+      "source": "Codex 每日自动化；产品与实验为设计假设。",
+      "url": ""
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "review-application",
+      "text": "2026-12-10 · 失败反例与边界：按年级自动关闭提示，可能伤害跨专业或基础不齐的学生；按速度判定专家，也会混淆猜测、熟悉题型与真正理解。减少冗余不等于删去必要条件、符号定义或安全说明。此设计限于具有可靠前测与教师审核示例的学习任务，不将提示次数或主观轻松程度转成固定能力标签。",
+      "source": "Codex 每日自动化；产品与实验为设计假设。",
+      "url": ""
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "review-application",
+      "text": "2026-12-10 · 验证实验与指标（待验证方案）：按相关先备水平分层随机比较统一逐步指导与可调整指导，保持内容范围和学习时间一致。分别报告低、高先备组在无提示新题上的求解与解释表现，并在一周后复测；检验指导方式与先备水平的交互，而不只看总体均分。主观努力、完成时间及主动求助为辅助指标。若某组学得更差，即使总体满意度提升也需修订该组路径；努力评分本身不能证明哪类负荷下降。",
+      "source": "Codex 每日自动化；产品与实验为设计假设。",
+      "url": ""
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "review-application",
+      "text": "2026-12-10 · 复习题：新版把提示减半，高基础组做得更快但新题得分不变，低基础组新题得分下降，是否全面上线？参考分析：不能。高基础组最多提供效率改善线索，低基础组存在学习损失。恢复其必要示例，复核分层准确性；在独立表现和延迟结果支持前，不宣称学习提升。在原实践反思框记录你的保留条件；联系“先验知识”的诊断与“脚手架”的逐步撤除。",
+      "source": "Codex 每日自动化；产品与实验为设计假设。",
+      "url": ""
+    }
+  ]
+}
