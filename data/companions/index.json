@@ -7,5 +7,6 @@
   "learning": "data/companions/learning.json",
   "reinforcement": "data/companions/reinforcement.json",
   "prior-knowledge": "data/companions/prior-knowledge.json",
-  "cognitive-load": "data/companions/cognitive-load.json"
+  "cognitive-load": "data/companions/cognitive-load.json",
+  "attention-working-memory": "data/companions/attention-working-memory.json"
 }
