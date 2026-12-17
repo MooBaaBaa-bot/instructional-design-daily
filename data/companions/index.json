@@ -9,5 +9,6 @@
   "prior-knowledge": "data/companions/prior-knowledge.json",
   "cognitive-load": "data/companions/cognitive-load.json",
   "attention-working-memory": "data/companions/attention-working-memory.json",
-  "metacognition-srl": "data/companions/metacognition-srl.json"
+  "metacognition-srl": "data/companions/metacognition-srl.json",
+  "learning-objectives": "data/companions/learning-objectives.json"
 }

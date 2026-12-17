@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "articleId": "learning-objectives",
+  "takeaway": "让目标、学生必须完成的任务和达标证据能相互解释。",
+  "scenario": "高校备课助手将“评价研究”目标配成术语选择题，教师难以发现测量偏差。",
+  "decision": "生成目标—任务—评分证据候选，由教师确认，并用真实学生回答检验。",
+  "counterexample": "将所有写作标为创造，模型代写报告却被当成学生高阶学习成果。",
+  "evaluation": "设计假设：随机分配教师使用普通生成器或证据对照版，控制课程材料与准备时间。盲评目标任务一致性与评分可用性；再比较学生无助手新材料评价任务的表现，另记教师修改量、误分类率与审核时间。仅目标文本改善不能证明学习收益。",
+  "evidenceStatus": "大学教学资源中的定义和版本已核验；AI 分类准确性及教学收益待验证。",
+  "reflection": {
+    "question": "哪条评分证据能够区分学生自己的判断与模型代做？",
+    "answer": "要求用新材料独立说明选择依据并回应反例；保存过程理由，不能只凭最终报告判断。"
+  },
+  "related": [
+    "metacognition-srl",
+    "prior-knowledge",
+    "memory-forgetting"
+  ],
+  "audit": {
+    "status": "权威资源定义及版本已核验",
+    "note": "修订版六类以哥伦比亚表格为准；康奈尔仅用于历史版本说明。未把分类当作效果保证。"
+  },
+  "claims": [
+    {
+      "claim": "学习目标可用动作与对象表达；修订版认知过程含记忆、理解、应用、分析、评价、创造。",
+      "source": "https://business.columbia.edu/samberg/teaching-strategies/learning-objectives-blooms-taxonomy",
+      "locator": "开篇定义段与 Bloom’s Revised Taxonomy 表格",
+      "scope": "教学设计框架，不是学生能力测量量表或 AI 效果证据。",
+      "checkedAt": "2026-11-10"
+    },
+    {
+      "claim": "布卢姆等人1956年提出框架，2001年更新。",
+      "source": "https://teaching.cornell.edu/resource/blooms-taxonomy",
+      "locator": "Framework 首段",
+      "scope": "版本沿革；页面后续旧版名称表不作为修订版顺序依据。",
+      "checkedAt": "2026-11-10"
+    },
+    {
+      "claim": "修订版将知识类型与认知过程分成两个维度。一个目标可占多个交叉格，例如同一写作目标既涉及分析概念性知识，又涉及据此创造。",
+      "source": "https://bcrc.bio.umass.edu/si/sites/bcrc.bio.umass.edu.si/files/Krathwohl_Revised_Taxonomy.pdf#page=4",
+      "locator": "第 214 页表 2，第 215 页表 3 与 The Taxonomy Table，第 216 页写作目标示例、图 1。",
+      "scope": "修订版编者对框架的说明和分类示例。它描述预期学习结果，不能据此判定学生已达标，也没有检验 AI 自动分类。",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "claim": "汇总 47 张动词表后，401 个不同动词中有 150 个出现在不止一个层次，explain 在六个层次中都曾出现。",
+      "source": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2020.00107/full",
+      "locator": "Methods 的资料来源及版本合并说明，Results 下 Unique Verbs 前两段。",
+      "scope": "面向英国高等教育的 35 个来源，包括高校、教材与专业机构，合并原版和修订版等英文表格。统计的是表格归类，未测实际题目或学生表现。",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "claim": "38 道以 explain 为提示词的生物学试题中，研究者将 27 道归为理解、6 道记忆、1 道分析、3 道评价、1 道创造。",
+      "source": "https://escholarship.org/content/qt9087k9x2/qt9087k9x2.pdf#page=10",
+      "locator": "Methods 第 3–5 页的题目来源与提示词筛选，第 8–9 页提示词分析与表 3A、3B，第 9–10 页 Limitations。",
+      "scope": "940 道生物学测评题中有 771 道进入提示词分析。研究者按题面编码，每题选一个认知过程，未考虑课堂是否讲过原题。不能推断学生实际思考、中文题目分布或 AI 准确率。",
+      "checkedAt": "2026-12-17"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-17",
+      "kind": "review-application",
+      "text": "2026-12-17 · 同一道题，可以有两个目标。修订版布卢姆分类把知识类型（事实性、概念性、程序性、元认知知识）和认知过程分开看。一个目标可以落在多个格子里。审题时先问学生要用什么知识，再问哪些思考步骤必须由学生完成。",
+      "source": "Krathwohl（2002），A Revision of Bloom’s Taxonomy: An Overview，第 214–216 页。原文核验于 2026-12-17。",
+      "url": "https://bcrc.bio.umass.edu/si/sites/bcrc.bio.umass.edu.si/files/Krathwohl_Revised_Taxonomy.pdf#page=4"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "review-application",
+      "text": "2026-12-17 · 查动词表会得到什么？研究者汇总了 47 张面向英国高校教学的英文动词表。401 个不同动词里，150 个被列在多个层次。把不同版本的表合起来看，explain（解释）在六层都出现过。",
+      "source": "Newton、Da Silva 与 Peters（2020），Methods 及 Results 的 Unique Verbs。原文核验于 2026-12-17。",
+      "url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2020.00107/full"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "review-application",
+      "text": "2026-12-17 · 再看真实试题。在另一项研究里，38 道用 explain 提问的生物学题中，研究者把 27 道归为理解，另 11 道分属记忆、分析、评价和创造。研究者没考虑课堂上是否讲过原题。要知道学生能否独立分析，还得看他们面对新材料时的作答。",
+      "source": "Larsen 等（2022），第 9 页表 3 及 Limitations。原文核验于 2026-12-17。",
+      "url": "https://escholarship.org/content/qt9087k9x2/qt9087k9x2.pdf#page=10"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "review-application",
+      "text": "2026-12-17 · 审题练习（模拟数据）｜大学统计课教师要考查学生能否识别分组构成对总通过率的影响。题干是“解释为什么甲班的总通过率更高”。入学基础较高的学生中，甲班 90 人中通过 72 人，乙班 10 人中通过 9 人。基础较低的学生中，甲班 10 人中通过 2 人，乙班 90 人中通过 27 人。",
+      "source": "Codex 每日自动化",
+      "url": ""
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "review-application",
+      "text": "2026-12-17 · 复习题｜AI 题库给出两个版本。A 版在图旁写明“甲班基础较高的学生占比更大，拉高了总通过率”，评分只看是否提到这句话。B 版只给人数，学生须比较两班各组的通过率，再用人数构成解释总结果。两个版本都用“解释”，哪一版更适合检验学生能否独立分析？在“产品实践”中写下你会保留的两项评分要求。",
+      "source": "Codex 每日自动化",
+      "url": ""
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "review-application",
+      "text": "2026-12-17 · 参考分析｜选 B 版。第一项看学生能否算出甲班总通过率 74%、乙班 36%，同时发现甲班在两组内都更低（80% 对 90%，20% 对 30%）。第二项看能否指出甲班有 90% 的人来自基础较高组，乙班只有 10%，从而解释方向为何反转。只写出“辛普森悖论”不给分析分。A 版可用于示范，照抄提示就能得分，无法区分独立推理与复述。",
+      "source": "Codex 每日自动化",
+      "url": ""
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "review-application",
+      "text": "2026-12-17 · 功能决策（设计假设）｜给教师同时展示题目、学生能看到的提示和得分条件。让 AI 试着只用提示拼出一份满分答案，逐句标出出处。若能拼成，请教师选择保留为示范，或移走泄露结论的提示。把计算通过率和解释权重影响分开评分。若目标只考分析，可以直接给出各组通过率。拼不成答案也不能自动放行，教师还需核对学生是否练过原题。",
+      "source": "Codex 每日自动化",
+      "url": ""
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "review-application",
+      "text": "2026-12-17 · 如何验证（设计假设）｜按前测分层，把学生随机分到两组，一组练原版题，另一组练经上述流程修订的题，控制练习时间与知识点。一周后撤去 AI，给出两道新情境题，一道出现反转，一道没有。教师在不知道分组的情况下，分别评判计算和解释。主指标是两题都能判断方向且用组别占比说明理由的学生比例。另看误报反转的比例，防止学生只记住套路。即使教师采纳建议更多，也要单独报告学习结果。",
+      "source": "Codex 每日自动化",
+      "url": ""
+    }
+  ]
+}
