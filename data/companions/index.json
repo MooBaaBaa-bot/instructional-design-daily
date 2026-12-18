@@ -10,5 +10,6 @@
   "cognitive-load": "data/companions/cognitive-load.json",
   "attention-working-memory": "data/companions/attention-working-memory.json",
   "metacognition-srl": "data/companions/metacognition-srl.json",
-  "learning-objectives": "data/companions/learning-objectives.json"
+  "learning-objectives": "data/companions/learning-objectives.json",
+  "constructive-alignment": "data/companions/constructive-alignment.json"
 }
