@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "articleId": "backward-design",
+  "takeaway": "先决定学生用什么表现证明学会，再决定课堂上练什么。",
+  "scenario": "高校图书馆员用 AI 准备信息核查课，系统先生成讲义，尚未明确如何判断学生学会。",
+  "decision": "教师先确认陌生截图核查任务和评分样例，再生成针对薄弱环节的练习。",
+  "counterexample": "按链接数量评分，让三次转载同一消息的答案胜过逐项核对原文的答案。",
+  "boundary": "探索任务可约定证据质量，保留学生自行选择问题与结论的空间。",
+  "evaluation": "将同一课程的讨论班随机分配到现有教案或按核查证据倒推的教案，控制时长和材料难度。一周后给两组同一条陌生通知，无助手独立核查；由不知道分组的馆员评分，比较准确追溯出处、用原文支持判断和识别证据不足三项达标比例，另记录缺测人数。",
+  "evidenceStatus": "框架原文已核验；备课助手工作流对迁移任务成绩的影响待验证。",
+  "reflection": {
+    "question": "学生提交了三个转载链接就拿满分，你会先改哪条评分规则？怎样知道学生换一条消息仍会核查？",
+    "answer": "让学生把消息中的具体说法对应到原始材料，并说明证据的局限。一周后换一条陌生通知，独立完成同样的判断。"
+  },
+  "related": [
+    "constructive-alignment",
+    "learning-objectives"
+  ],
+  "audit": {
+    "status": "作者原文已核验",
+    "note": "白皮书用于核对设计原则；校内案例和实验均为设计假设。"
+  },
+  "claims": [
+    {
+      "claim": "作者将迁移列为目标，并提出预期结果、评价证据、学习计划三个设计阶段。",
+      "source": "https://jaymctighe.com/wp-content/uploads/2020/06/UbD-White-Paper.pdf",
+      "locator": "Introduction: What Is the UbD Framework? 第 2–4 条原则；The Three Stages of Backward Design 首段。",
+      "scope": "课程及单元的规划框架，未直接检验 AI 备课产品。",
+      "checkedAt": "2026-11-12"
+    },
+    {
+      "claim": "逆向设计第二阶段要依据预期目标选择证据。小组任务应配合同一目标下的个人证据，例如让设计团队成员改以个人身份评审新方案。检验迁移时可在新情境中减少提示。",
+      "source": "https://files.ascd.org/pdfs/publications/books/UBD_Guide_AdvancedConcepts_downloads.pdf#page=78",
+      "locator": "Wiggins & McTighe (2012), The Understanding by Design Guide to Advanced Concepts in Creating and Reviewing Units, Module M, Figure M.14, Performance Tasks 与 Other Evidence，PDF 第 78–79 页。",
+      "scope": "作者针对单元评价设计的指导。角色转换是可选做法，文中未实测 AI 助教、独立评审功能或延迟测验的效果。",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "claim": "审查评价任务时应同时考虑学生能否在缺乏理解时完成得很好，以及理解深入的学生会不会因目标以外的要求而表现不佳。",
+      "source": "https://files.ascd.org/pdfs/publications/books/UBD_Guide_AdvancedConcepts_downloads.pdf#page=78",
+      "locator": "Wiggins & McTighe (2012), Module M, Figure M.14, Performance Tasks 末条 two-question validity test 和 Rubrics，PDF 第 78 页。",
+      "scope": "用于审查任务和评分标准能否反映目标能力。若表达本身属于目标，也应单独收集表达能力的证据。",
+      "checkedAt": "2026-12-19"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-19",
+      "kind": "review-application",
+      "text": "2026-12-19 · 小组报告拿了高分，每个人都学会了吗？｜逆向设计先问每个人要能独立做什么，再决定收集什么证据，最后安排练习。Wiggins 和 McTighe 建议给小组任务配一项指向同一目标的个人任务。学生可以先参与设计，再独立评审别人的方案。",
+      "source": "Wiggins 与 McTighe（2012），图 M.14，PDF 第 78–79 页。原文核验于 2026-12-19。",
+      "url": "https://files.ascd.org/pdfs/publications/books/UBD_Guide_AdvancedConcepts_downloads.pdf#page=78"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "review-application",
+      "text": "2026-12-19 · 产品场景（设计假设）｜高校《学习分析》课上，四人小组用 AI 生成助教周报。教师想知道每个人能否判断一条结论有没有数据支持。小林负责排版，报告里的计算全对。产品要给小林标记「能独立审核数据」，还缺什么？",
+      "source": "Codex 每日自动化",
+      "url": ""
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "review-application",
+      "text": "2026-12-19 · 复习题｜请替小林审一条模拟周报。甲班 100 人，本周向 AI 提问 60 次。乙班 50 人，提问 40 次。周报写道「乙班提过问题的学生占比更高」。你会批准这句话吗？只向数据团队再要一项统计，你要什么？",
+      "source": "Codex 每日自动化",
+      "url": ""
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "review-application",
+      "text": "2026-12-19 · 参考分析｜先退回。甲、乙两班人均提问分别为 0.6 次和 0.8 次。乙班的 40 次可能来自同一个人，也可能来自 40 个人。要比较覆盖率，得拿到各班本周提过问题的去重学生数。若甲班有 45 人、乙班有 15 人提问，覆盖率分别为 45% 和 30%。此时可以改写为「乙班人均提问更多，甲班提问覆盖率更高」。两项数据都不足以说明哪个班学得更好。",
+      "source": "Codex 每日自动化",
+      "url": ""
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "review-application",
+      "text": "2026-12-19 · 倒推功能（设计假设）｜在生成小组练习前，请教师先写出个人达标条件。数据不足时能指出缺什么，数据齐全时能算对并判断结论是否成立。练习时让 AI 生成两种周报，教师核对数字。先让每人独立批注，再开放 AI 反馈和组内讨论。教师端分开显示团队作品与个人判断。只有小组报告时，个人栏显示「待补证据」。",
+      "source": "Codex 每日自动化",
+      "url": ""
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "review-application",
+      "text": "2026-12-19 · 失败反例与边界｜用作者的两问检查原型。没理解的学生能靠一键接受 AI 改写过关吗？理解了的学生会因不会排版失分吗？若目标是审核数据，允许圈出问题并用算式说明。若目标还包括团队协作，就另看成员如何回应质疑、共同修订，个人算对一题无法替代这部分证据。",
+      "source": "Codex 每日自动化",
+      "url": ""
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "review-application",
+      "text": "2026-12-19 · 如何验证（设计假设）｜按小组随机分配，一组先独立批注再看 AI 反馈，另一组先看同样的反馈再批注，材料和总时长相同。一周后，每人不用 AI 审核两份陌生的视频学习周报，两份都声称「超过半数选课学生看过视频」。第一份写着 80 人选课、视频播放 100 次。第二份写着 60 人选课，其中 36 人看过，人数已去重。由不知分组的教师盲评，比较两组中既能退回第一份并指出缺什么，又能批准第二份并算对比例的学生占比。另记两份都退回的比例，检查学生是否只学会了质疑。",
+      "source": "Codex 每日自动化",
+      "url": ""
+    }
+  ]
+}

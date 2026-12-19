@@ -11,5 +11,6 @@
   "attention-working-memory": "data/companions/attention-working-memory.json",
   "metacognition-srl": "data/companions/metacognition-srl.json",
   "learning-objectives": "data/companions/learning-objectives.json",
-  "constructive-alignment": "data/companions/constructive-alignment.json"
+  "constructive-alignment": "data/companions/constructive-alignment.json",
+  "backward-design": "data/companions/backward-design.json"
 }
