@@ -13,5 +13,6 @@
   "learning-objectives": "data/companions/learning-objectives.json",
   "constructive-alignment": "data/companions/constructive-alignment.json",
   "backward-design": "data/companions/backward-design.json",
-  "scaffolding": "data/companions/scaffolding.json"
+  "scaffolding": "data/companions/scaffolding.json",
+  "addie": "data/companions/addie.json"
 }

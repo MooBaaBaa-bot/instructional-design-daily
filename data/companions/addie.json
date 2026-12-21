@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "articleId": "addie",
+  "takeaway": "用分析、设计、开发、实施、评价组织教学工作，让学生表现推动下一轮修改。",
+  "scenario": "高校实验中心开发 AI 预习助手，学生会背误差定义却难以解释实际测量数据。",
+  "decision": "依据报告中的错误确定目标，制作小单元原型，教师审阅后试用，以独立作答决定下一轮修改。",
+  "counterexample": "五阶段文档齐全，只用点击率判断课程有效。",
+  "boundary": "五阶段可小步迭代；学科解释仍需教师审核，模型生成速度不能代替学生表现证据。",
+  "evaluation": "设计假设：同课讨论班随机使用原预习材料或新原型，保持时间、知识点和测量难度一致。一周后让学生独立解释陌生数据，盲评解释是否引用数值、识别异常并说明推断局限。另记先备知识、缺测比例、教师审核时间与模型反馈错误率。",
+  "evidenceStatus": "大学教学资源支持阶段定义与迭代方式；AI 预习方案的学习效果待验证。",
+  "reflection": {
+    "question": "预习助手使用率很高，实验报告仍重复同一种错误，你会回到哪个阶段，收集什么材料？",
+    "answer": "先回到分析，比较学生预习作答与实验报告，确定困难发生在哪一步；再调整设计或反馈，用新的数据解释任务检验改动。"
+  },
+  "related": [
+    "backward-design",
+    "scaffolding",
+    "learning-objectives"
+  ],
+  "audit": {
+    "status": "权威资源相关章节已核验",
+    "note": "引用限于工作结构与课程改进方法，未宣称 ADDIE 或 AI 产品具有固定效果量。"
+  },
+  "claims": [
+    {
+      "claim": "ADDIE 包含五阶段，课程不同部分可以在不同阶段迭代。",
+      "source": "https://teachingcommons.stanford.edu/teaching-guides/foundations-course-design/theory-practice/instructional-design-framework",
+      "locator": "A systematic approach to designing learning experiences 五条定义及其后两段。",
+      "scope": "高校课程设计方法说明。",
+      "checkedAt": "2026-11-14"
+    },
+    {
+      "claim": "开发阶段可反复测试审阅，实施时检查学生端材料，评价可使用形成性与总结性评估。",
+      "source": "https://students.tippie.uiowa.edu/tippie-resources/technology/instructional-design/models/addie-model",
+      "locator": "Steps in the ADDIE model，Step 3、Step 4、Step 5。",
+      "scope": "大学课程开发指南，未检验本案例 AI 产品。",
+      "checkedAt": "2026-11-14"
+    },
+    {
+      "claim": "Branch 在分析阶段建议先测量实际表现，确认期望表现，再辨别差距的原因。若障碍来自资源条件或流程缺陷，可优先改变条件或修正流程。",
+      "source": "https://link.springer.com/chapter/10.1007/978-0-387-09506-6_2",
+      "locator": "Branch (2009), Instructional Design: The ADDIE Approach，第 1 章 Analyze，Validate the Performance Gap，第 26–29 页，图 1.1 及 Step 3 的 Lack of Resources、Limited Process Capacity。",
+      "scope": "这是作者对教学设计需求分析的程序性建议。原书未检验下文的 AI 口语评分、复核流程或课堂干预效果。",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "claim": "Yoon 等在 395 名英语非母语者的 1185 份综合口语回答中，按要点逐一标注有无，接受语义相符的不同表达。训练集与测试集按说话人分开，另用四折轮换保留整套未参与训练的题目。",
+      "source": "https://aclanthology.org/W19-4432.pdf#page=6",
+      "locator": "Yoon 等 (2019), Toward Automated Content Feedback Generation for Non-native Spontaneous Speech，第 4 节 Data（第 308 页及表 1）和第 6 节 Experiment（第 310 页）。",
+      "scope": "英语综合口语测评的 4 套题、共 12 道题，每题 6 个内容要点。标注的是回答有没有表达要点，未评价某个具体教学产品。",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "claim": "以自动转写为输入时，组合模型 CMB 判断要点有无的平均准确率在训练见过题目的测试中为 0.80，在未见题目上为 0.71。改用人工转写的相应值为 0.79 和 0.71。",
+      "source": "https://aclanthology.org/W19-4432.pdf#page=6",
+      "locator": "Yoon 等 (2019)，第 7.1、7.2 节，第 311 页，表 2、表 3 中 ASR 与 Manual 的 CMB 行，accuracy 列。",
+      "scope": "这是该数据集特定分类器对六个要点的平均表现。准确率不能替代判为遗漏的样本中实际遗漏的比例。两种转写的平均结果接近，无法据此断定个别错判的原因或推算学习增益。",
+      "checkedAt": "2026-12-21"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-21",
+      "kind": "review-application",
+      "text": "2026-12-21 · AI 提醒 12 次，就该加一节课吗？｜模拟案例中，大学英语课要求学生听完校园通知后，用英语转述讲座改到哪里、为什么改。换了一套题，AI 助教把 12 份回答标成「没说改址原因」。教师想给全班加练因果句。作为产品经理，你会先看什么？",
+      "source": "Codex 每日自动化",
+      "url": ""
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "review-application",
+      "text": "2026-12-21 · 复习题｜教师回听这 12 份录音。5 份说了原因，转写漏掉了那句话。4 份转写完整，学生用自己的话讲清了原因，系统仍判遗漏。2 份确实没说，另 1 份听不清。你会把哪几份交给教师安排补练？还要抽查哪一批回答，才能知道系统是否漏掉了实际没说原因的回答？",
+      "source": "Codex 每日自动化",
+      "url": ""
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "review-application",
+      "text": "2026-12-21 · 参考分析｜先请那 2 位学生各自复述一条新通知，再查是没听出原因，还是听懂了却说不出来。另外 9 份误报中，5 份先查转写，4 份先查评分。听不清的 1 份请学生重录。还要抽查系统判为「已说出」的回答，找出漏报。只看这 12 份，推不出全班的遗漏率。",
+      "source": "Codex 每日自动化",
+      "url": ""
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "review-application",
+      "text": "2026-12-21 · 分析阶段的决定｜Branch 建议先查清实际表现和目标之间的差距，再判断教学能解决其中哪一部分。这里的目标是让听众明白改址原因。通知说「The hall is under repair.」，学生说「They’re still fixing the hall.」，意思已经传达。若评分器只认原句，增加跟读练习会把评分问题留在原处。",
+      "source": "Branch（2009），《Instructional Design: The ADDIE Approach》第 1 章，第 26–29 页。核验于 2026-12-21。",
+      "url": "https://link.springer.com/chapter/10.1007/978-0-387-09506-6_2"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "review-application",
+      "text": "2026-12-21 · 换题也要验收｜Yoon 等在英语综合口语研究中发现，使用自动转写时，组合模型判断内容要点有无的平均准确率，在训练时见过的题目上是 80%，在没见过的题目上是 71%。两组测试的说话人均未参与模型训练。这个结果提示我们要留出新题检查评分，不能据此推算本班有多少学生漏说。",
+      "source": "Yoon 等（2019），第 4、6、7 节，表 2–3。核验于 2026-12-21。",
+      "url": "https://aclanthology.org/W19-4432.pdf#page=6"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "review-application",
+      "text": "2026-12-21 · 从设计到试用（设计假设）｜教师先写出一对评分样例。「大厅在维修」给出了原因，「讲座换到图书馆」只给出了地点。开发时把原音、转写和评分依据并排放在教师复核页。对疑似转写错误，用校正后的文本再评一次，看判定是否改变。试用时让教师先复核再推送补练。若目标还包括指定句式，单独评分，避免把句式差异记成内容遗漏。",
+      "source": "Codex 每日自动化",
+      "url": ""
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "review-application",
+      "text": "2026-12-21 · 分开验证（设计假设）｜先留出一套未参与调试的新题，让两名教师独立听评全部回答，解决分歧后，在实际说出原因的回答中算误报率，在实际漏说的回答中算漏报率。再把已听懂却漏说原因的学生随机分到「听后列出地点和原因再复述」或「直接复述」两组，材料、练习时长相同。一周后撤掉提示，换一条陌生通知，请不知道分组的教师盲评。比较能独立说清新地点和改址原因的学生比例。即使系统误报减少，也要单独看这项学习结果。",
+      "source": "Codex 每日自动化",
+      "url": ""
+    }
+  ]
+}
