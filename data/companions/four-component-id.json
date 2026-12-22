@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "articleId": "four-component-id",
+  "takeaway": "让学生练完整任务，并在需要推理、操作和熟练化的地方配置不同支持。",
+  "scenario": "高校 AI 数据分析实训中，学生能操作软件，却难以将问题、样本和结论连贯起来。",
+  "decision": "围绕完整调查任务安排方法比较材料、适时操作说明及有条件的专项练习。",
+  "counterexample": "所有步骤都有生成答案，提交报告成功却缺少学生自己选择方法的证据。",
+  "boundary": "新手任务可简化并提供支持；专项重复只针对需要高度自动化且整体任务练习不足的部分。",
+  "evaluation": "设计假设：在同一课程随机分配学生使用现有平台或四类支持原型，控制总练习时长与材料难度。一周后独立分析陌生调查，由不知分组的教师评价问题方法匹配、样本范围判断及结论依据，另记操作错误、求助次数和缺测率。",
+  "evidenceStatus": "官网定义及适用条件已核验；AI 平台的学习收益待实验。",
+  "reflection": {
+    "question": "学生的软件操作都正确，却用一个班的调查代表全校。下一轮你会增加哪类支持，怎样检查效果？",
+    "answer": "提供有关样本与结论范围的支持性信息，请学生比较两种推断。再换一份调查，独立判断能代表谁，并说明依据。"
+  },
+  "related": [
+    "cognitive-load",
+    "scaffolding",
+    "addie"
+  ],
+  "audit": {
+    "status": "模型官网相关段落已核验",
+    "note": "只用官网支持组成部分及功能定义，案例与实验为设计假设。"
+  },
+  "claims": [
+    {
+      "claim": "四要素围绕学习任务组织，支持性信息服务非例行推理，程序性信息服务常规操作；部分任务练习具有额外自动化需求条件。",
+      "source": "https://www.4cid.org/about/",
+      "locator": "The model；Component 1–4，尤其 Component 4 首段。",
+      "scope": "复杂技能与专业能力课程的设计原则。",
+      "checkedAt": "2026-11-15"
+    },
+    {
+      "claim": "4C/ID 建议在每个复杂度层级安排有代表性的完整任务，沿真实工作中会变化的维度变换案例。同一层级内可以从研读示范、补全方案过渡到独立完成。",
+      "source": "https://www.4cid.org/wp-content/uploads/2021/04/vanmerrienboer-4cid-overview-of-main-design-principles-2021.pdf#page=4",
+      "locator": "van Merriënboer（2019），The Four-Component Instructional Design Model: An Overview of its Main Design Principles，第 4–5 页图 1 及 Component 1 下的 Variability、Levels of Complexity、Support and Guidance。",
+      "scope": "模型作者阐述的复杂技能教学设计原则。案例数量、任务分级方式和选厅任务均由本例设定。",
+      "checkedAt": "2026-12-22"
+    },
+    {
+      "claim": "作者建议在学生能独立完成本层级末尾的任务后，再进入更复杂的任务。进入新层级时重新提供指导，随后逐步减少。",
+      "source": "https://www.4cid.org/wp-content/uploads/2021/04/vanmerrienboer-4cid-overview-of-main-design-principles-2021.pdf#page=4",
+      "locator": "van Merriënboer（2019），第 5 页 Support and Guidance，开头至示范与补全任务示例。",
+      "scope": "针对学习任务支持的安排。未给出适用于所有技能的连续答对次数，也未验证 AI 自动推荐下一题的效果。",
+      "checkedAt": "2026-12-22"
+    },
+    {
+      "claim": "Paas 与 van Merriënboer 的几何实验中，直接研读完整例题时，高变式组与低变式组的迁移题平均正确率分别为 62.2% 和 47.8%，事后比较差异显著。先解题再看解答时，两组为 27.8% 和 28.9%，差异未达显著。练习方式与变式程度的交互显著，变式主效应不显著。",
+      "source": "https://ris.utwente.nl/ws/files/288323661/Paas1994variability.pdf#page=8",
+      "locator": "Paas 与 van Merriënboer（1994），Variability of Worked Examples and Transfer of Geometrical Problem-Solving Skills，第 124 页 Participants 与 Materials，第 126–127 页 Transfer test、实验程序，第 129 页表 2 与其后迁移正确率分析，第 130 页讨论。",
+      "scope": "荷兰技术学校数控编程课程的 60 名学生随机分为四组，迁移测验共 6 道几何题。结论限于该实验条件，未比较整套 4C/ID、会务实训或生成式 AI 的长期学习效果。",
+      "checkedAt": "2026-12-22"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-22",
+      "kind": "review-application",
+      "text": "2026-12-22 · 何时给学生加难度？｜假设在高校会展策划课上，小林已能独立为一场活动选厅、算价并解释取舍。AI 实训助手准备把下一题改成两场同时举办，沿用上一题的无提示模式。此时，学生多了一项需要自己协调的工作。你会恢复哪一种帮助？",
+      "source": "Codex 每日自动化",
+      "url": ""
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "review-application",
+      "text": "2026-12-22 · 先试一道题（模拟案例）｜普通场 42 人，直播场 30 人，同时开场，每场独占一个厅。甲厅 50 座，能直播，300 元。乙厅 45 座，不能直播，400 元。丙厅 35 座，能直播，600 元。总预算 800 元，满足要求后尽量省钱。小林先给普通场订了最便宜的甲厅。你会怎样追问？请先给出一套可行方案，再看丙厅降到 350 元后，最省钱的安排会不会变。",
+      "source": "Codex 每日自动化",
+      "url": ""
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "review-application",
+      "text": "2026-12-22 · 参考分析｜先问「甲厅订走后，直播场还能选谁？两场一共多少钱？」只剩丙厅能直播，合计 900 元，超出预算。把普通场放乙厅、直播场放甲厅，共 700 元，这是原价下唯一可行的组合。丙厅降价后，按普通场、直播场的顺序，甲丙、乙甲、乙丙分别要 650、700、750 元。三种都可行，甲丙最省。若系统仍只接受乙甲，就会把更好的方案判错。",
+      "source": "Codex 每日自动化",
+      "url": ""
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "review-application",
+      "text": "2026-12-22 · 为什么重新给提示｜从单场变成双场，把某个厅分给一场活动，就会改变另一场的选择。初次遇到这类任务，可先给一张表，让学生自己填两场的分配、冲突和总价。同一层级内变换价格和设备条件，逐步撤表，直到学生能独立比较方案。4C/ID 建议学生进入更复杂的一组任务时重新获得指导。",
+      "source": "van Merriënboer（2019），第 4–5 页，图 1 与 Support and Guidance。核验于 2026-12-22。",
+      "url": "https://www.4cid.org/wp-content/uploads/2021/04/vanmerrienboer-4cid-overview-of-main-design-principles-2021.pdf#page=4"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "review-application",
+      "text": "2026-12-22 · 变式练习的证据｜在一项有 60 名技术学校学生参加的几何实验中，低变式只换数值，高变式还改变求解目标和图形在坐标系中的位置。直接研读完整例题时，高、低变式组的迁移题平均正确率分别为 62.2% 和 47.8%。先解题再看解答时，两组差异未达显著。仅凭这项研究，不能断言 AI 多换几种题面就能改善迁移。",
+      "source": "Paas 与 van Merriënboer（1994），第 124、126–127、129 页，表 2。核验于 2026-12-22。",
+      "url": "https://ris.utwente.nl/ws/files/288323661/Paas1994variability.pdf#page=8"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "review-application",
+      "text": "2026-12-22 · 功能决策（设计假设）｜教师把整份选厅方案设为交付物。课前给学生看一对方案，讲清哪些条件必须满足、哪些可以权衡。填报价单时才弹出录入说明。若学生经常混淆计价单位，且岗位要求快速换算、完整任务练习量又不足，再加短练习。AI 反馈分开指出冲突、超支和可节省的费用，保留学生自己改选的机会。",
+      "source": "Codex 每日自动化",
+      "url": ""
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "review-application",
+      "text": "2026-12-22 · 怎样验证（设计假设）｜让已独立完成单场任务的学生随机使用两个版本。进入双场任务后，一组先用比较表再撤去，另一组始终不用表。两组材料和练习时长相同。一周后撤去 AI 和表格，用两道新题改变直播设备分布和报价，让最省钱的组合随之改变。请不知分组的教师盲评，比较两题都能排除冲突、选出最低总价并解释取舍的学生比例，另记可行但未选到最低价的情况。",
+      "source": "Codex 每日自动化",
+      "url": ""
+    }
+  ]
+}
