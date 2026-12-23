@@ -15,5 +15,6 @@
   "backward-design": "data/companions/backward-design.json",
   "scaffolding": "data/companions/scaffolding.json",
   "addie": "data/companions/addie.json",
-  "four-component-id": "data/companions/four-component-id.json"
+  "four-component-id": "data/companions/four-component-id.json",
+  "inquiry-based": "data/companions/inquiry-based.json"
 }
