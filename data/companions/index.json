@@ -16,5 +16,6 @@
   "scaffolding": "data/companions/scaffolding.json",
   "addie": "data/companions/addie.json",
   "four-component-id": "data/companions/four-component-id.json",
-  "inquiry-based": "data/companions/inquiry-based.json"
+  "inquiry-based": "data/companions/inquiry-based.json",
+  "problem-based": "data/companions/problem-based.json"
 }
